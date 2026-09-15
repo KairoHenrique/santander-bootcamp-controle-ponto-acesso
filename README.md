@@ -1,4 +1,4 @@
-# Controle de Ponto e Acesso — Spring Boot
+# Construindo um Sistema de Controle de Ponto e Acesso com Spring Boot
 
 [![status](https://img.shields.io/badge/status-entregue-success)](https://github.com/KairoHenrique/santander-bootcamp-controle-ponto-acesso)
 [![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white)](https://openjdk.org/)
